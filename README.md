@@ -139,4 +139,4 @@ The concepts visualized here are used in real-world applications every day:
 
 ---
 
-Made with ❤️ by [Your Name]
+Made with ❤️ by [CODELY DS]
